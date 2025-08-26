@@ -1,0 +1,31 @@
+.nav {
+    overflow: hidden;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    gap: 2rem;
+    background-color: #218048;
+    color: white;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+    padding: 14px 20px;
+    display: block;
+}
+
+.main-title {
+    text-align: center;;
+    margin-top: 20%;
+}
+
+.intro {
+    text-align: center;
+    margin: 0 20%;
+}
+
+.header {
+    text-align: center;
+    margin: 5%;
+}
